@@ -1,1 +1,2 @@
-git test
+git new test
+new Write
